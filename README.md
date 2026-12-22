@@ -1,5 +1,7 @@
 # saucedemo-playwright-ts
 
+[![Playwright tests](https://github.com/MuradHsynv/saucedemo-typescript/actions/workflows/playwright.yml/badge.svg)](https://github.com/MuradHsynv/saucedemo-typescript/actions/workflows/playwright.yml)
+
 TypeScript test automation framework for [SauceDemo](https://www.saucedemo.com) built with Playwright.
 
 A TypeScript port of the existing JavaScript TAF, adding static typing, interfaces, abstract classes, enums, generic types, and decorators.
